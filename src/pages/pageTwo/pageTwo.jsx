@@ -7,8 +7,8 @@ function PageTwo() {
   const [timeLeft, setTimeLeft] = useState("");
 
   // Horário alvo (mude aqui)
-  const targetHour = 24;
-  const targetMinute = 30;
+  const targetHour = 41;
+  const targetMinute = 10;
   const targetSecond = 0;
 
   useEffect(() => {
