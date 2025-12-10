@@ -7,7 +7,7 @@ function PageTwo() {
   const [timeLeft, setTimeLeft] = useState("");
 
   // Horário alvo (mude aqui)
-  const targetHour = 41;
+  const targetHour = 17;
   const targetMinute = 10;
   const targetSecond = 0;
 
