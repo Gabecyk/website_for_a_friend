@@ -1,0 +1,18 @@
+.arrows {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.arrowicon {
+    font-size: 40pt;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    margin: auto 20px;
+}
+
+.arrowicon:hover {
+    color: rgb(182, 182, 182);
+}

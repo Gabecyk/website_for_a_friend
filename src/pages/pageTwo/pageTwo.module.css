@@ -1,0 +1,51 @@
+.container {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 20px;
+}
+
+.hour {
+    font-size: 48pt;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+
+.img {
+    /* REMOVA background-color: green; */
+    height: 60%;
+    width: 90%;
+    
+    /* Propriedades para configurar a imagem de fundo */
+    background-size: cover; /* Faz a imagem cobrir toda a área */
+    background-position: center; /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Garante que a imagem não se repita */
+    
+    /* Propriedades para posicionar o texto sobre a imagem */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Posiciona o texto na parte de baixo da imagem */
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.img > div {
+    /* Ajuste para o div interno que contém o parágrafo */
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo escuro semi-transparente para o texto */
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 80%;
+    text-align: center;
+}
+
+.img > div > p {
+    color: white; /* Cor do texto para contraste com o fundo escuro */
+    margin: 0;
+}
